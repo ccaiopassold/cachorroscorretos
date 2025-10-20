@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<!-- Página de login e registro, antes do usuário ir pro dashboard -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cachorros Corretos</title>
+
+    <!-- Conexão com Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome para ícones (sol, olho, etc) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS principal da página e botões -->
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/botao.css">
+</head>
+
+<body>
+    <!-- Botão de tema claro/escuro -->
+    <button id="theme-toggle" aria-label="Alternar tema"><i class="fas fa-sun"></i></button>
+
+    <!-- Container para notificações tipo erro ou sucesso -->
+    <div id="notification-container"></div>
+
+    <!-- Container principal de autenticação -->
+    <div id="auth-container" class="auth-container">
+        <div class="auth-form-wrapper">
+            <!-- Formulário de login -->
+            <form id="login-form" class="auth-form">
+                <div class="form-header">
+                    <img src="../img/logoCachorros.png.png" alt="Logo" class="form-logo">
+                    <h1>Login</h1>
+                </div>
+                <!-- Campo de email -->
+                <div class="form-group">
+                    <label for="login-username">Email</label>
+                    <input type="text" id="login-username" required placeholder="Digite seu email...">
+                </div>
+                <!-- Campo de senha -->
+                <div class="form-group">
+                    <label for="login-password">Senha</label>
+                    <input type="password" id="login-password" required placeholder="Digite sua senha...">
+                </div>
+                <button type="submit">Entrar</button>
+                <!-- Link para trocar pro formulário de registro -->
+                <p class="form-switch">Não tem uma conta? <a href="#" id="show-register">Crie uma aqui</a></p>
+            </form>
+
+            <!-- Formulário de registro (começa escondido) -->
+            <form id="register-form" class="auth-form hidden">
+                <div class="form-header">
+                    <img src="../img/logoCachorros.png.png" alt="Logo" class="form-logo">
+                    <h1>Seja bem-vindo</h1>
+                </div>
+                <!-- Campos do registro -->
+                <div class="form-group">
+                    <label for="register-name">Nome</label>
+                    <input type="text" id="register-name" required placeholder="Digite seu nome...">
+                </div>
+                <div class="form-group">
+                    <label for="register-lastname">Sobrenome</label>
+                    <input type="text" id="register-lastname" required placeholder="Digite seu sobrenome...">
+                </div>
+                <div class="form-group">
+                    <label for="register-username">Email</label>
+                    <input type="text" id="register-username" required placeholder="Digite seu email...">
+                </div>
+                <div class="form-group">
+                    <label for="register-password">Senha</label>
+                    <input type="password" id="register-password" required placeholder="Digite sua senha...">
+                </div>
+                <button type="submit">Cadastrar</button>
+                <!-- Link para voltar pro login -->
+                <p class="form-switch">Já tem conta? <a href="#" id="show-login">Faça login</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer fixo de direitos autorais -->
+    <footer class="footer">
+        © 2025 Cachorros Corretos. Todos os direitos reservados.
+    </footer>
+
+    <!-- JS da página -->
+    <script src="../JS/script.js"></script>
+    <script src="../JS/botao.js"></script>
+</body>
+</html>

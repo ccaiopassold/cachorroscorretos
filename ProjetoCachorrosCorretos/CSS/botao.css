@@ -1,0 +1,13 @@
+/* Botão de alternar tema (ícone sol/lua) */
+#theme-toggle {
+    background: transparent; /* sem fundo, só o ícone aparece */
+    border: none;            /* sem borda */
+    font-size: 20px;         /* tamanho do ícone */
+    cursor: pointer;         /* muda o cursor pra mãozinha ao passar */
+    color: #222;             /* cor padrão do ícone no tema claro */
+}
+
+/* Quando o tema escuro estiver ativo */
+.dark-theme #theme-toggle {
+    color: #f3f4f6;          /* ícone fica clarinho pra aparecer no fundo escuro */
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- configurando fontes do Google e ícones do Font Awesome -->
+    <title>Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- CSS do dashboard e botões -->
+    <link rel="stylesheet" href="../CSS/dashboard.css">
+    <link rel="stylesheet" href="../CSS/botao.css">
+    <!-- JS do dashboard e tema escuro/claro -->
+    <script src="../JS/dashboard.js" defer></script>
+    <script src="../JS/botao.js" defer></script>
+</head>
+<body>
+    <!-- Container para notificações tipo erro ou sucesso -->
+    <div id="dashboard-notification-container"></div>
+
+    <!-- Barra de navegação superior -->
+    <nav class="top-nav">
+        <!-- Mensagem de boas-vindas ao usuário -->
+        <span id="welcome-message"></span>
+
+        <!-- Configurações (layout, tema, logout) -->
+        <div class="settings-container">
+            <button id="settings-toggle" aria-label="Abrir configurações">
+                <i class="fas fa-cog"></i> <!-- ícone de engrenagem -->
+            </button>
+            <div id="settings-menu" class="settings-menu hidden">
+                <!-- Botões para escolher o layout do catálogo -->
+                <div class="layout-options">
+                    <span>Visualização:</span>
+                    <button class="layout-btn" data-layout="list-view" title="Lista">
+                        <i class="fas fa-list"></i>
+                    </button>
+                    <button class="layout-btn" data-layout="grid-3" title="3 Colunas">
+                        <i class="fas fa-th"></i>
+                    </button>
+                    <button class="layout-btn" data-layout="grid-4" title="4 Colunas">
+                        <i class="fas fa-th-large"></i>
+                    </button>
+                    <button class="layout-btn" data-layout="grid-5" title="5 Colunas">
+                        <i class="fas fa-grip-horizontal"></i>
+                    </button>
+                </div>
+
+                <!-- Alternar tema claro/escuro -->
+                <div class="theme-option">
+                    <span>Tema:</span>
+                    <button id="theme-toggle" aria-label="Alternar tema">
+                        <i class="fas fa-sun"></i>
+                    </button>
+                </div>
+
+                <!-- Botão de logout -->
+                <a href="index.html" id="logout-button" class="logout-button">
+                    <i class="fas fa-sign-out-alt"></i> Sair
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Conteúdo principal da dashboard -->
+    <div class="main-content">
+        <h1>Catálogo de Cachorros</h1>
+        <!-- Logo -->
+        <img src="../img/logoCachorros.png.png" alt="Logo" class="dashboard-logo">
+        
+        <!-- Campo de busca por raça -->
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Buscar por raça...">
+        </div>
+
+        <!-- Container para o modo lista (1 cachorro por vez) -->
+        <div id="list-view-container" class="list-view-container hidden"></div>
+
+        <!-- Container para o catálogo em grid (vários cachorros) -->
+        <div id="dogCatalog" class="catalog-grid"></div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        © 2025 Cachorros Corretos. Todos os direitos reservados.
+    </footer>
+
+    <!-- Modal (janela pop-up) e backdrop para quando abrir detalhes do cachorro -->
+    <div id="modal-backdrop" class="modal-backdrop hidden"></div>
+    <div id="dog-modal" class="dog-modal hidden">
+        <button id="close-modal" class="close-modal-btn">&times;</button>
+        <div id="modal-content">
+            <!-- Conteúdo do modal é preenchido via JS -->
+        </div>
+    </div>
+</body>
+</html>
