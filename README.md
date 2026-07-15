@@ -39,6 +39,3 @@ Aplicar conceitos de desenvolvimento web, incluindo:
 ## 📚 Contexto acadêmico
 Projeto desenvolvido como parte das atividades avaliativas do curso técnico no SENAI, com foco em integração entre front-end e dados externos.
 
----
-
-💡 Desenvolvido por Davi
